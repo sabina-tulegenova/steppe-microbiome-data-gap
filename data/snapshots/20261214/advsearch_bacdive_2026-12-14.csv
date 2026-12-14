@@ -1,0 +1,22 @@
+"The number of entries per field is limited to 10 for this overview. If you want the whole information you can use the API or the ""Download selection"" menu on the Webpage."
+"When using BacDive for research please cite our paper https://doi.org/10.1093/nar/gkae959"
+
+ID,designation_header,strain_number_header,is_type_strain_header,species,Country
+8964,"Cc c673","DSM 51331",0,"Corallococcus coralloides",KAZ
+24467,AK83,"DSM 23913",0,"Ensifer meliloti",KAZ
+24469,AK58,"DSM 23808",0,"Ensifer meliloti",KAZ
+5461,Y,"DSM 12658, JCM 10970",1,"Ferroplasma acidiphilum",KAZ
+24019,G-21,"DSM 19814, BKM 1325, CCM 3496, CCUG 22402, NCTC 11526, VKM 1325",1,"Flavobacterium thermophilum",KAZ
+1446,"B-10340, U","DSM 23175, VKM B-2229",1,"Geobacillus uzenensis",KAZ
+21918,"Hp g275",,0,"Herpetosiphon sp.",KAZ
+6334,"Pl vt4","DSM 14659",0,"Kofleria flava",KAZ
+176482,"DK 4","DSM 118623",0,"Micromonospora sp.",KAZ
+139845,"SBUG 1947","DSM 28162",0,"Paenibacillus apiarius",KAZ
+176993,DK31,"DSM 116794",0,"Plantactinospora sp.",KAZ
+169414,"Strain 22","DSM 113594",0,"Prosthecodimorpha staleyi",KAZ
+130715,A12-2,"DSM 30943",0,"Streptomyces sp.",KAZ
+130716,A10-2,"DSM 30944",0,"Streptomyces sp.",KAZ
+157891,A9-2,"DSM 30945",0,"Streptomyces sp.",KAZ
+157892,A9-3,"DSM 30946",0,"Streptomyces sp.",KAZ
+157893,A12-1,"DSM 30947",0,"Streptomyces sp.",KAZ
+18034,"AT-1 (=1A)","DSM 9293, VKM B-1269",1,"Sulfobacillus thermosulfidooxidans",KAZ

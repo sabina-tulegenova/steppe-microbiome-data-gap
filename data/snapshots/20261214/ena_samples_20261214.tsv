@@ -1,0 +1,386 @@
+sample_accession	sample_description	tax_id	country
+SAMEA117851242	16S	410658	Kazakhstan
+SAMEA117851248	16S	410658	Kazakhstan
+SAMEA117851259	16S	410658	Kazakhstan
+SAMEA117851261	16S	410658	Kazakhstan
+SAMEA117851263	16S	410658	Kazakhstan
+SAMEA117851270	16S	410658	Kazakhstan
+SAMEA117851273	16S	410658	Kazakhstan
+SAMEA117851338	18S	410658	Kazakhstan
+SAMEA117851347	18S	410658	Kazakhstan
+SAMEA117851348	18S	410658	Kazakhstan
+SAMEA117851350	18S	410658	Kazakhstan
+SAMEA117851352	18S	410658	Kazakhstan
+SAMEA117851354	18S	410658	Kazakhstan
+SAMEA117851360	18S	410658	Kazakhstan
+SAMEA117851361	18S	410658	Kazakhstan
+SAMEA117851363	18S	410658	Kazakhstan
+SAMEA117851364	18S	410658	Kazakhstan
+SAMEA117851365	18S	410658	Kazakhstan
+SAMEA117851366	18S	410658	Kazakhstan
+SAMEA120608788	Global standardised soil eukaryome dataset, sample GloSED_G6201, 40 subsamples pooled	410658	Kazakhstan
+SAMEA120608789	Global standardised soil eukaryome dataset, sample GloSED_G6202, 40 subsamples pooled	410658	Kazakhstan
+SAMEA120608794	Global standardised soil eukaryome dataset, sample GloSED_G6207, 40 subsamples pooled	410658	Kazakhstan
+SAMEA120608797	Global standardised soil eukaryome dataset, sample GloSED_G6210, 40 subsamples pooled	410658	Kazakhstan
+SAMN53325415	Soil sample from Kazakhstan	410658	Kazakhstan
+SAMN53325416	Soil sample from Kazakhstan	410658	Kazakhstan
+SAMN53325427	Soil sample from Kazakhstan	410658	Kazakhstan
+SAMN53325430	Soil sample from Kazakhstan	410658	Kazakhstan
+SAMN53325431	Soil sample from Kazakhstan	410658	Kazakhstan
+SAMN04417404	Keywords: GSC:MIxS MIMS:5.0	410658	Kazakhstan: Eest-Kazakhstan region
+SAMN15677713	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: West Kazakhstan, (Lebedevka)
+SAMN15677720	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: West Kazakhstan, (Lebedevka)
+SAMN15677726	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: West Kazakhstan, (Lebedevka)
+SAMN15677729	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: West Kazakhstan, (Lebedevka)
+SAMN15677731	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: West Kazakhstan, (Lebedevka)
+SAMN15677737	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: West Kazakhstan, (Lebedevka)
+SAMN15677741	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: West Kazakhstan, (Lebedevka)
+SAMN15677742	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: West Kazakhstan, (Lebedevka)
+SAMN15677743	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: West Kazakhstan, (Lebedevka)
+SAMN15677744	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: West Kazakhstan, (Lebedevka)
+SAMN15677745	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: West Kazakhstan, (Lebedevka)
+SAMN62231889	Keywords: GSC:MIxS MIMS:6.0	410658	Kazakhstan: East Kazakhstan Region
+SAMN62231890	Keywords: GSC:MIxS MIMS:6.0	410658	Kazakhstan: East Kazakhstan Region
+SAMN63021950	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Pervomaisk
+SAMN63021951	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Pervomaisk
+SAMN15921204	Keywords: GSC:MIxS MIMARKS:5.0	410658	Kazakhstan: Uralsk
+SAMN62231894	Keywords: GSC:MIxS MIMS:6.0	410658	Kazakhstan: Abay Region
+SAMN62231896	Keywords: GSC:MIxS MIMS:6.0	410658	Kazakhstan: Abay Region
+SAMN62231880	Keywords: GSC:MIxS MIMS:6.0	410658	Kazakhstan: Almaty Region
+SAMN24294580	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294585	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294587	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294609	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294644	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294649	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294650	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294653	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294689	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294691	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294714	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294547	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294558	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294562	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294615	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294618	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294625	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294629	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294633	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294635	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294645	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294646	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294647	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294654	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294658	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294660	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294666	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294667	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294668	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294671	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294676	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294699	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294700	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294709	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294712	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294716	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMEA120608791	Global standardised soil eukaryome dataset, sample GloSED_G6204, 40 subsamples pooled	410658	Kazakhstan
+SAMEA120608804	Global standardised soil eukaryome dataset, sample GloSED_G6217, 40 subsamples pooled	410658	Kazakhstan
+SAMEA120608805	Global standardised soil eukaryome dataset, sample GloSED_G6218, 40 subsamples pooled	410658	Kazakhstan
+SAMEA117851240	16S	410658	Kazakhstan
+SAMEA117851247	16S	410658	Kazakhstan
+SAMEA117851265	16S	410658	Kazakhstan
+SAMEA117851343	18S	410658	Kazakhstan
+SAMEA117851346	18S	410658	Kazakhstan
+SAMEA117851353	18S	410658	Kazakhstan
+SAMEA117851356	18S	410658	Kazakhstan
+SAMEA117851357	18S	410658	Kazakhstan
+SAMEA117851359	18S	410658	Kazakhstan
+SAMEA117851371	18S	410658	Kazakhstan
+SAMEA120608790	Global standardised soil eukaryome dataset, sample GloSED_G6203, 40 subsamples pooled	410658	Kazakhstan
+SAMEA120608796	Global standardised soil eukaryome dataset, sample GloSED_G6209, 40 subsamples pooled	410658	Kazakhstan
+SAMEA120608799	Global standardised soil eukaryome dataset, sample GloSED_G6212, 40 subsamples pooled	410658	Kazakhstan
+SAMN51794777	Keywords: GSC:MIxS MIMS:6.0	410658	Kazakhstan
+SAMN53325405	Soil sample from Kazakhstan	410658	Kazakhstan
+SAMN53325408	Soil sample from Kazakhstan	410658	Kazakhstan
+SAMN53325412	Soil sample from Kazakhstan	410658	Kazakhstan
+SAMN53325414	Soil sample from Kazakhstan	410658	Kazakhstan
+SAMN53325417	Soil sample from Kazakhstan	410658	Kazakhstan
+SAMN53325418	Soil sample from Kazakhstan	410658	Kazakhstan
+SAMN53325419	Soil sample from Kazakhstan	410658	Kazakhstan
+SAMN53325422	Soil sample from Kazakhstan	410658	Kazakhstan
+SAMN53325425	Soil sample from Kazakhstan	410658	Kazakhstan
+SAMN53325426	Soil sample from Kazakhstan	410658	Kazakhstan
+SAMN53325436	Soil sample from Kazakhstan	410658	Kazakhstan
+SAMN15677721	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: West Kazakhstan, (Lebedevka)
+SAMN15677739	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: West Kazakhstan, (Lebedevka)
+SAMN62231885	Keywords: GSC:MIxS MIMS:6.0	410658	Kazakhstan: East Kazakhstan Region
+SAMN62231886	Keywords: GSC:MIxS MIMS:6.0	410658	Kazakhstan: East Kazakhstan Region
+SAMN62231887	Keywords: GSC:MIxS MIMS:6.0	410658	Kazakhstan: East Kazakhstan Region
+SAMN62231888	Keywords: GSC:MIxS MIMS:6.0	410658	Kazakhstan: East Kazakhstan Region
+SAMN63021946	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Ridder
+SAMN15921234	Keywords: GSC:MIxS MIMARKS:5.0	410658	Kazakhstan: Alatau
+SAMN53087978	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda
+SAMN53087980	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda
+SAMN63021944	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Ridder
+SAMN63021945	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Ridder
+SAMN63021949	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Pervomaisk
+SAMN24294549	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294552	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294640	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294641	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294688	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294693	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294703	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294710	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294711	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294713	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294720	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294554	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294557	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294565	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294571	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294572	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294583	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294589	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294590	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294596	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294605	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294607	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294610	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294619	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294622	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294623	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294632	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294639	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294656	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294669	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294679	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294681	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294686	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294687	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294698	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294704	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMEA117851243	16S	410658	Kazakhstan
+SAMEA117851249	16S	410658	Kazakhstan
+SAMEA117851251	16S	410658	Kazakhstan
+SAMEA117851252	16S	410658	Kazakhstan
+SAMEA117851262	16S	410658	Kazakhstan
+SAMEA117851269	16S	410658	Kazakhstan
+SAMEA117851271	16S	410658	Kazakhstan
+SAMEA117851340	18S	410658	Kazakhstan
+SAMEA117851341	18S	410658	Kazakhstan
+SAMEA117851345	18S	410658	Kazakhstan
+SAMEA117851358	18S	410658	Kazakhstan
+SAMEA117851369	18S	410658	Kazakhstan
+SAMEA117851372	18S	410658	Kazakhstan
+SAMEA117851373	18S	410658	Kazakhstan
+SAMEA120608802	Global standardised soil eukaryome dataset, sample GloSED_G6215, 40 subsamples pooled	410658	Kazakhstan
+SAMN51794779	Keywords: GSC:MIxS MIMS:6.0	410658	Kazakhstan
+SAMN53325413	Soil sample from Kazakhstan	410658	Kazakhstan
+SAMN53325420	Soil sample from Kazakhstan	410658	Kazakhstan
+SAMN53325428	Soil sample from Kazakhstan	410658	Kazakhstan
+SAMN53325433	Soil sample from Kazakhstan	410658	Kazakhstan
+SAMN53325434	Soil sample from Kazakhstan	410658	Kazakhstan
+SAMN53325435	Soil sample from Kazakhstan	410658	Kazakhstan
+SAMN51794782	Keywords: GSC:MIxS MIMS:6.0	410658	Kazakhstan
+SAMN15677724	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: West Kazakhstan, (Lebedevka)
+SAMN15677715	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: West Kazakhstan, (Lebedevka)
+SAMN15677716	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: West Kazakhstan, (Lebedevka)
+SAMN15677719	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: West Kazakhstan, (Lebedevka)
+SAMN15677725	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: West Kazakhstan, (Lebedevka)
+SAMN15677734	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: West Kazakhstan, (Lebedevka)
+SAMN15677738	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: West Kazakhstan, (Lebedevka)
+SAMN15677746	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: West Kazakhstan, (Lebedevka)
+SAMN15921244	Keywords: GSC:MIxS MIMARKS:5.0	410658	Kazakhstan: Taukum desert
+SAMN62231879	Keywords: GSC:MIxS MIMS:6.0	410658	Kazakhstan: Almaty Region
+SAMN62231882	Keywords: GSC:MIxS MIMS:6.0	410658	Kazakhstan: Almaty Region
+SAMN24294592	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294594	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294613	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294659	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294702	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294545	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294550	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294553	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294555	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294556	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294563	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294564	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294567	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294568	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294575	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294576	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294577	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294579	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294582	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294586	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294602	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294611	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294617	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294626	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294630	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294634	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294651	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294661	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294678	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294680	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294682	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294683	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294685	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294692	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294695	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMEA117851244	16S	410658	Kazakhstan
+SAMEA117851260	16S	410658	Kazakhstan
+SAMEA117851342	18S	410658	Kazakhstan
+SAMEA117851351	18S	410658	Kazakhstan
+SAMEA117851370	18S	410658	Kazakhstan
+SAMEA117851254	16S	410658	Kazakhstan
+SAMEA117851255	16S	410658	Kazakhstan
+SAMEA117851256	16S	410658	Kazakhstan
+SAMEA117851258	16S	410658	Kazakhstan
+SAMEA117851266	16S	410658	Kazakhstan
+SAMEA117851267	16S	410658	Kazakhstan
+SAMEA117851339	18S	410658	Kazakhstan
+SAMEA120608792	Global standardised soil eukaryome dataset, sample GloSED_G6205, 40 subsamples pooled	410658	Kazakhstan
+SAMEA120608793	Global standardised soil eukaryome dataset, sample GloSED_G6206, 40 subsamples pooled	410658	Kazakhstan
+SAMEA120608798	Global standardised soil eukaryome dataset, sample GloSED_G6211, 40 subsamples pooled	410658	Kazakhstan
+SAMEA120608801	Global standardised soil eukaryome dataset, sample GloSED_G6214, 40 subsamples pooled	410658	Kazakhstan
+SAMN51794776	Keywords: GSC:MIxS MIMS:6.0	410658	Kazakhstan
+SAMN51794778	Keywords: GSC:MIxS MIMS:6.0	410658	Kazakhstan
+SAMN51794781	Keywords: GSC:MIxS MIMS:6.0	410658	Kazakhstan
+SAMN53325404	Soil sample from Kazakhstan	410658	Kazakhstan
+SAMN53325407	Soil sample from Kazakhstan	410658	Kazakhstan
+SAMN53325410	Soil sample from Kazakhstan	410658	Kazakhstan
+SAMN53325421	Soil sample from Kazakhstan	410658	Kazakhstan
+SAMN53325424	Soil sample from Kazakhstan	410658	Kazakhstan
+SAMN53325429	Soil sample from Kazakhstan	410658	Kazakhstan
+SAMN53325409	Soil sample from Kazakhstan	410658	Kazakhstan
+SAMN04417410	Keywords: GSC:MIxS MIMS:5.0	410658	Kazakhstan: Eest-Kazakhstan region
+SAMN04417411	Keywords: GSC:MIxS MIMS:5.0	410658	Kazakhstan: Eest-Kazakhstan region
+SAMN15677722	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: West Kazakhstan, (Lebedevka)
+SAMN15677723	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: West Kazakhstan, (Lebedevka)
+SAMN15677730	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: West Kazakhstan, (Lebedevka)
+SAMN15677732	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: West Kazakhstan, (Lebedevka)
+SAMN15677733	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: West Kazakhstan, (Lebedevka)
+SAMN15677735	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: West Kazakhstan, (Lebedevka)
+SAMN15677736	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: West Kazakhstan, (Lebedevka)
+SAMN15677728	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: West Kazakhstan, (Lebedevka)
+SAMN15921579	Keywords: GSC:MIxS MIMARKS:5.0	410658	Kazakhstan: Alatau
+SAMN53087979	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda
+SAMN63021947	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Ridder
+SAMN15921570	Keywords: GSC:MIxS MIMARKS:5.0	410658	Kazakhstan: Taukum desert
+SAMN62231884	Keywords: GSC:MIxS MIMS:6.0	410658	Kazakhstan: Almaty Region
+SAMN62231881	Keywords: GSC:MIxS MIMS:6.0	410658	Kazakhstan: Almaty Region
+SAMN62231895	Keywords: GSC:MIxS MIMS:6.0	410658	Kazakhstan: Abay Region
+SAMN24294548	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294559	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294628	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294662	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294663	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294715	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294717	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294541	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294546	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294551	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294569	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294574	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294578	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294581	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294588	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294595	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294598	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294603	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294606	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294616	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294631	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294638	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294642	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294648	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294657	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294665	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294674	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294675	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294690	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294697	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294706	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294708	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294718	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294719	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMEA117851241	16S	410658	Kazakhstan
+SAMEA117851245	16S	410658	Kazakhstan
+SAMEA117851246	16S	410658	Kazakhstan
+SAMEA117851250	16S	410658	Kazakhstan
+SAMEA117851253	16S	410658	Kazakhstan
+SAMEA117851257	16S	410658	Kazakhstan
+SAMEA117851264	16S	410658	Kazakhstan
+SAMEA117851268	16S	410658	Kazakhstan
+SAMEA117851272	16S	410658	Kazakhstan
+SAMEA117851274	16S	410658	Kazakhstan
+SAMEA117851275	16S	410658	Kazakhstan
+SAMEA117851344	18S	410658	Kazakhstan
+SAMEA117851349	18S	410658	Kazakhstan
+SAMEA117851355	18S	410658	Kazakhstan
+SAMEA117851362	18S	410658	Kazakhstan
+SAMEA117851367	18S	410658	Kazakhstan
+SAMEA117851368	18S	410658	Kazakhstan
+SAMEA120608795	Global standardised soil eukaryome dataset, sample GloSED_G6208, 40 subsamples pooled	410658	Kazakhstan
+SAMEA120608800	Global standardised soil eukaryome dataset, sample GloSED_G6213, 40 subsamples pooled	410658	Kazakhstan
+SAMEA120608803	Global standardised soil eukaryome dataset, sample GloSED_G6216, 40 subsamples pooled	410658	Kazakhstan
+SAMN51794780	Keywords: GSC:MIxS MIMS:6.0	410658	Kazakhstan
+SAMN51794783	Keywords: GSC:MIxS MIMS:6.0	410658	Kazakhstan
+SAMN51794784	Keywords: GSC:MIxS MIMS:6.0	410658	Kazakhstan
+SAMN53325406	Soil sample from Kazakhstan	410658	Kazakhstan
+SAMN53325411	Soil sample from Kazakhstan	410658	Kazakhstan
+SAMN53325423	Soil sample from Kazakhstan	410658	Kazakhstan
+SAMN53325432	Soil sample from Kazakhstan	410658	Kazakhstan
+SAMN15677712	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: West Kazakhstan, (Lebedevka)
+SAMN15677714	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: West Kazakhstan, (Lebedevka)
+SAMN15677717	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: West Kazakhstan, (Lebedevka)
+SAMN15677727	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: West Kazakhstan, (Lebedevka)
+SAMN15677740	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: West Kazakhstan, (Lebedevka)
+SAMN15677718	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: West Kazakhstan, (Lebedevka)
+SAMN15921569	Keywords: GSC:MIxS MIMARKS:6.0	410658	Kazakhstan: Uralsk
+SAMN63021948	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Pervomaisk
+SAMN62231891	Keywords: GSC:MIxS MIMS:6.0	410658	Kazakhstan: Zhetysu Region
+SAMN62231892	Keywords: GSC:MIxS MIMS:6.0	410658	Kazakhstan: Zhetysu Region
+SAMN62231893	Keywords: GSC:MIxS MIMS:6.0	410658	Kazakhstan: Zhetysu Region
+SAMN62231883	Keywords: GSC:MIxS MIMS:6.0	410658	Kazakhstan: Almaty Region
+SAMN24294542	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294543	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294544	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294561	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294566	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294573	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294591	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294599	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294604	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294614	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294621	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294677	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294684	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294705	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294570	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294608	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294637	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294643	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294655	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294560	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294584	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294593	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294597	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294600	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294601	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294612	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294620	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294624	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294627	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294636	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294652	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294664	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294670	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294672	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294673	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294694	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294696	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294701	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
+SAMN24294707	Metagenome or environmental sample from soil metagenome	410658	Kazakhstan: Kyzylorda region (incubated in the laboratory)
