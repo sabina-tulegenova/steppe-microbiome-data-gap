@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+title: "Soil microbiome data coverage of Kazakhstan: a dated snapshot of public repository holdings"
+message: "If you use this dataset, please cite it as below."
+type: dataset
+authors:
+  - family-names: "Tulegenova"
+    given-names: "Sabina"
+    affiliation: "M. Kozybayev North Kazakhstan University"
+    orcid: "https://orcid.org/0009-0005-8767-9961"
+abstract: >-
+  An audit of NCBI SRA, ENA, MGnify and BacDive holdings for soil
+  microbiomes of Kazakhstan, with emphasis on North Kazakhstan Region.
+  Covers 743 SRA runs resolved to 17 BioProjects, of which six were
+  retained after subject screening, and all 18 BacDive strain records
+  with Country = KAZ, each inspected individually for isolation source.
+  Includes search strategy, screening criteria, raw exports and an
+  explicit scope statement. Snapshot date 2026-12-14.
+date-released: 2026-12-14
+version: 1.0.0
+license: CC-BY-4.0
+keywords:
+  - soil microbiome
+  - Kazakhstan
+  - Eurasian steppe
+  - data availability
+  - NCBI SRA
+  - MGnify
+  - BacDive
+  - plant growth-promoting bacteria
+references:
+  - type: article
+    title: "BacDive in 2025: the core database for prokaryotic strain data"
+    doi: "10.1093/nar/gkae959"
+    journal: "Nucleic Acids Research"
+    year: 2025
