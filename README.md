@@ -66,7 +66,7 @@ single reconnaissance transect.
 |---|---|---|
 | NCBI SRA | complete | 7 queries; 743 runs resolved to 17 BioProjects |
 | MGnify | complete | 2 samples |
-| ENA Portal | complete at sample level | geography is not indexed at read level |
+| `ena_samples_20261214.tsv` | ENA Portal | sample-level search, tax_id 410658, country Kazakhstan; fields: sample_accession, sample_description, tax_id, country |
 | BacDive | complete for `Country` | isolation source not among exported fields |
 | CNCB-NGDC (GSA) | incomplete | keyword filtering did not apply |
 | VKM, ATCC, JCM, CGMCC, GCM | not searched | — |
