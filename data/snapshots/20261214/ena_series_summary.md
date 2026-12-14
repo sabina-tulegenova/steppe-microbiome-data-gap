@@ -23,9 +23,6 @@ records.
 
 ## Notes
 
-The Portal API returns duplicate accession rows as an artefact of
-pagination; deduplicate by `sample_accession` before counting.
-
 Two small series (SAMN53087978–980, SAMN04417404–411) were not
 assigned to a project during this audit.
 
