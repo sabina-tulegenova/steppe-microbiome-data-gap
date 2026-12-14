@@ -17,6 +17,7 @@ abstract: >-
   explicit scope statement. Snapshot date 2026-12-14.
 date-released: 2026-12-14
 version: 1.0.0
+doi: "10.5281/zenodo.25190960"
 license: CC-BY-4.0
 keywords:
   - soil microbiome
