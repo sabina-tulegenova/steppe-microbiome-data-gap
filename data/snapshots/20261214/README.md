@@ -6,7 +6,7 @@ adding a new dated directory.
 | File | Source | Query |
 |---|---|---|
 | `sra_runinfo_20261214.csv` | NCBI SRA | Q2, Send to → File → RunInfo |
-| `ena_samples_20261214.tsv` | ENA Portal | sample-level search, taxon 410658, country Kazakhstan |
+| `ena_samples_20261214.tsv` | ENA Portal | sample-level search, tax_id 410658, country Kazakhstan; fields: sample_accession, sample_description, tax_id, country |
 | `advsearch_bacdive_2026-12-14.csv` | BacDive | advanced search, Country contains Kazakhstan, predictions excluded |
 
 ## Notes
