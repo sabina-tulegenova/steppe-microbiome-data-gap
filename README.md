@@ -7,8 +7,8 @@ Kazakhstan, with emphasis on North Kazakhstan Region.
 |---|---|
 | **Snapshot date** | 2026-12-14 |
 | **Author** | Sabina Tulegenova, M. Kozybayev North Kazakhstan University |
-| **ORCID** | [0009-0005-8767-9961](https://orcid.org/0009-0005-8767-9961) |
-| **DOI** | to be added after Zenodo release |
+| **DOI** | [10.5281/zenodo.25190960](https://doi.org/10.5281/zenodo.25190960) |
+| **DOI** | 10.5281/zenodo.25190960 |
 | **License** | CC BY 4.0 |
 
 ## Rationale
